@@ -1,0 +1,7 @@
+{
+  "name": "CoviVision AI",
+  "description": "A high-fidelity COVID-19 analysis and educational platform featuring AI-powered chest X-ray screening, real-time statistics, and health resources.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
